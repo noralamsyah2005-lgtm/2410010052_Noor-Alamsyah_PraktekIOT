@@ -1,0 +1,63 @@
+[
+    {
+        "id": "05f97f1aac8e96b0",
+        "type": "ui_switch",
+        "z": "fc1ad56d924a43a8",
+        "name": "",
+        "label": "Relay",
+        "tooltip": "",
+        "group": "ui_group1",
+        "order": 2,
+        "width": "6",
+        "height": "1",
+        "passthru": true,
+        "decouple": "false",
+        "topic": "relay",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "ON",
+        "onvalueType": "str",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "OFF",
+        "offvalueType": "str",
+        "officon": "",
+        "offcolor": "",
+        "animate": true,
+        "className": "",
+        "x": 150,
+        "y": 220,
+        "wires": [
+            [
+                "c16de0d80aabea4e"
+            ]
+        ]
+    },
+    {
+        "id": "ui_group1",
+        "type": "ui_group",
+        "name": "Monitoring & Kontrol",
+        "tab": "ui_tab1",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_tab1",
+        "type": "ui_tab",
+        "name": "Kontrol",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "dfd5a64d1b9f3e7a",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
